@@ -1,0 +1,5 @@
+# Ephemeral plans and scratch files
+plan/
+tmp/
+*~
+*.swp
